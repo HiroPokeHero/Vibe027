@@ -1,0 +1,168 @@
+{
+  "matchDurationSeconds": 180,
+  "difficulty": "normal",
+  "soundVolume": 0.8,
+  "gamePace": "normal",
+  "thinkingAssist": true,
+  "pitch": {
+    "width": 640,
+    "length": 1100,
+    "inGoalDepth": 120
+  },
+  "playerTeam": {
+    "name": "Japan Sevens (桜)",
+    "shortName": "JPN",
+    "color": "#e11d48",
+    "accentColor": "#ffffff",
+    "players": [
+      {
+        "id": "p1",
+        "name": "Matsuda (PR)",
+        "number": 1,
+        "position": "Prop",
+        "speed": 160,
+        "power": 245,
+        "tackleSkill": 85,
+        "passSkill": 70
+      },
+      {
+        "id": "p2",
+        "name": "Horikoshi (HO)",
+        "number": 2,
+        "position": "Hooker",
+        "speed": 170,
+        "power": 235,
+        "tackleSkill": 82,
+        "passSkill": 75
+      },
+      {
+        "id": "p3",
+        "name": "Inagaki (PR)",
+        "number": 3,
+        "position": "Prop",
+        "speed": 155,
+        "power": 255,
+        "tackleSkill": 90,
+        "passSkill": 65
+      },
+      {
+        "id": "p4",
+        "name": "Nagare (SH)",
+        "number": 4,
+        "position": "Scrum-half",
+        "speed": 215,
+        "power": 175,
+        "tackleSkill": 65,
+        "passSkill": 95
+      },
+      {
+        "id": "p5",
+        "name": "Tamura (SO)",
+        "number": 5,
+        "position": "Fly-half",
+        "speed": 205,
+        "power": 185,
+        "tackleSkill": 72,
+        "passSkill": 92
+      },
+      {
+        "id": "p6",
+        "name": "Fukuoka (WTB)",
+        "number": 6,
+        "position": "Wing",
+        "speed": 235,
+        "power": 190,
+        "tackleSkill": 75,
+        "passSkill": 80
+      },
+      {
+        "id": "p7",
+        "name": "Matsushima (FB)",
+        "number": 7,
+        "position": "Fullback",
+        "speed": 225,
+        "power": 195,
+        "tackleSkill": 78,
+        "passSkill": 85
+      }
+    ]
+  },
+  "cpuTeam": {
+    "name": "All Blacks 7s",
+    "shortName": "NZL",
+    "color": "#171717",
+    "accentColor": "#ffffff",
+    "players": [
+      {
+        "id": "c1",
+        "name": "Moli (PR)",
+        "number": 1,
+        "position": "Prop",
+        "speed": 165,
+        "power": 250,
+        "tackleSkill": 86,
+        "passSkill": 68
+      },
+      {
+        "id": "c2",
+        "name": "Coles (HO)",
+        "number": 2,
+        "position": "Hooker",
+        "speed": 175,
+        "power": 240,
+        "tackleSkill": 84,
+        "passSkill": 74
+      },
+      {
+        "id": "c3",
+        "name": "Moody (PR)",
+        "number": 3,
+        "position": "Prop",
+        "speed": 158,
+        "power": 255,
+        "tackleSkill": 88,
+        "passSkill": 65
+      },
+      {
+        "id": "c4",
+        "name": "Smith (SH)",
+        "number": 4,
+        "position": "Scrum-half",
+        "speed": 220,
+        "power": 175,
+        "tackleSkill": 68,
+        "passSkill": 96
+      },
+      {
+        "id": "c5",
+        "name": "Mo'unga (SO)",
+        "number": 5,
+        "position": "Fly-half",
+        "speed": 210,
+        "power": 185,
+        "tackleSkill": 74,
+        "passSkill": 92
+      },
+      {
+        "id": "c6",
+        "name": "Reiko (WTB)",
+        "number": 6,
+        "position": "Wing",
+        "speed": 240,
+        "power": 205,
+        "tackleSkill": 76,
+        "passSkill": 78
+      },
+      {
+        "id": "c7",
+        "name": "Beauden (FB)",
+        "number": 7,
+        "position": "Fullback",
+        "speed": 230,
+        "power": 200,
+        "tackleSkill": 80,
+        "passSkill": 88
+      }
+    ]
+  }
+}
